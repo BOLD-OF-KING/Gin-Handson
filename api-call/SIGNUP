@@ -1,0 +1,6 @@
+curl -i -X POST http://localhost:8080/signup \
+  -H "Content-Type: application/json" \
+  -d '{
+    "Email": "test3@example.com",
+    "Password": "secret123"
+  }'

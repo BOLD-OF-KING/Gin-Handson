@@ -1,0 +1,10 @@
+TOKEN="eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QzQGV4YW1wbGUuY29tIiwiZXhwIjoxNzk4NjQwNDMwLCJ1c2VyX2lkIjoxfQ.Eq18oBOCnE8JujpwIAy6_DDGTvgcsd7nGLUMw03Poem_aqo8RJoF1VdAfC7wj0LIjKkRUExswYNuPF0DX0EAjw"
+
+curl -i -X POST http://localhost:8080/events \
+  -H "Content-Type: application/json" \
+  -H "Authorization: $TOKEN" \
+  -d '{
+    "Name": "xxx",
+    "Description": "xxx",
+    "Location": "xxxx"
+  }'

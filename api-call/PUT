@@ -1,0 +1,7 @@
+curl -i -X PUT http://localhost:8080/events/1 \
+  -H "Content-Type: application/json" \
+  -d '{
+    "Name": "New",
+    "Description": "----",
+    "Location": "Chennai"
+  }'
